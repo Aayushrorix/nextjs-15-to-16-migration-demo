@@ -6,7 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
+    "lint": "eslint .",
     "smoke": "node scripts/smoke.mjs"
   },
   "dependencies": {
@@ -20,8 +20,7 @@
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "eslint": "^9",
-    "eslint-config-next": "16.5.3",
-    "@eslint/eslintrc": "^3"
+    "eslint-config-next": "16.5.3"
   },
   "overrides": {
     "@types/react": "19.3.4",
