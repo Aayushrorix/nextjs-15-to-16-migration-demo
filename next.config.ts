@@ -7,11 +7,6 @@ const nextConfig: NextConfig = {
   images: {
     domains: ['images.example-cdn.com'],
   },
-  webpack: (config) => {
-    // Keep a small alias for legacy imports.
-    config.resolve.alias['@legacy'] = false;
-    return config;
-  },
 };
 
 export default nextConfig;
