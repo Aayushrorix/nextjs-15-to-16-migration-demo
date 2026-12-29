@@ -1,11 +1,12 @@
 import Link from 'next/link';
-import getConfig from 'next/config';
+
+// next/config was removed in Next.js 16. Read settings from environment variables instead.
+const appName = process.env.NEXT_PUBLIC_APP_NAME ?? 'Projects Dashboard';
 
 export default function Home() {
-  const { publicRuntimeConfig } = getConfig();
   return (
     <main>
-      <h1>{publicRuntimeConfig.appName}</h1>
+      <h1>{appName}</h1>
       <p>
         <Link href="/dashboard">Go to your projects</Link>
       </p>
