@@ -42,4 +42,4 @@ npm run lint
 
 ## Blog post
 
-Read the full write-up on the Rorix Technologies blog: https://www.rorixtech.com/blogs
+Read the full write-up on the Rorix Technologies blog: [https://www.rorixtech.com/blogs/next-js-15-to-16-upgrade-a-tested-step-by-step-guide](https://www.rorixtech.com/blogs/next-js-15-to-16-upgrade-a-tested-step-by-step-guide)
